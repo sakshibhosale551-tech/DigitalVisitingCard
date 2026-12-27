@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="720" y1="0" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20232A"/>
+      <stop offset="1" stop-color="#111318"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="231" x2="501" y1="83" y2="231" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#393D46"/>
+      <stop offset="1" stop-color="#22252D"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="440" fill="url(#bg)"/>
+  <path d="M133 217h454M360 143v197M214 217v122m292-122v122" stroke="#656871" stroke-dasharray="5 8" stroke-linecap="round" stroke-width="2"/>
+  <path d="M242 220c-34 0-61-27-61-60 0-31 23-57 53-60 17-50 67-83 122-77 43 5 79 34 93 73 43-7 83 26 83 70 0 30-22 55-51 54H242Z" fill="url(#cloud)" stroke="#858891" stroke-width="3"/>
+  <path d="M293 139h134m-114-22h95m-73 45h51" stroke="#FF6B2B" stroke-linecap="round" stroke-width="5"/>
+  <rect x="77" y="316" width="120" height="62" rx="7" fill="#20232A" stroke="#5C6069" stroke-width="2"/>
+  <rect x="98" y="331" width="77" height="6" rx="3" fill="#F5F5F3"/>
+  <rect x="98" y="347" width="47" height="5" rx="2.5" fill="#FF6B2B"/>
+  <rect x="98" y="361" width="65" height="5" rx="2.5" fill="#656871"/>
+  <rect x="300" y="316" width="120" height="62" rx="7" fill="#20232A" stroke="#5C6069" stroke-width="2"/>
+  <path d="m329 337-13 10 13 10m35-20 13 10-13 10m-9-24-11 29" stroke="#FF6B2B" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <rect x="523" y="316" width="120" height="62" rx="7" fill="#20232A" stroke="#5C6069" stroke-width="2"/>
+  <circle cx="557" cy="347" r="11" fill="#FF6B2B"/>
+  <path d="M580 339h43m-43 16h31" stroke="#858891" stroke-linecap="round" stroke-width="5"/>
+  <circle cx="133" cy="217" r="8" fill="#FF6B2B"/>
+  <circle cx="587" cy="217" r="8" fill="#FF6B2B"/>
+  <circle cx="214" cy="339" r="8" fill="#FF6B2B"/>
+  <circle cx="506" cy="339" r="8" fill="#FF6B2B"/>
+  <circle cx="360" cy="340" r="8" fill="#FF6B2B"/>
+</svg>

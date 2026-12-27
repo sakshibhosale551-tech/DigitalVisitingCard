@@ -1,0 +1,10 @@
+
+{
+  "name": "aasha-sm-digital-visiting-card",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "node scripts/build.mjs"
+  }
+}

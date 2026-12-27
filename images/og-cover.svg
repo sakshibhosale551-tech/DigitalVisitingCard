@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101f3b"/>
+      <stop offset="1" stop-color="#050b18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="83%" cy="42%" r="54%">
+      <stop stop-color="#2674ff" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#2674ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0v42" fill="none" stroke="#b8d0ff" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <path d="M72 78h62" stroke="#67a3ff" stroke-width="4" stroke-linecap="round"/>
+  <text x="72" y="129" fill="#9bc2ff" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="5">AASHA-SM TECHNOLOGIES</text>
+  <text x="72" y="225" fill="#f3f7ff" font-family="Georgia,serif" font-size="58">Innovating Today.</text>
+  <text x="72" y="295" fill="#9bc2ff" font-family="Georgia,serif" font-size="58">Building Tomorrow.</text>
+  <text x="75" y="365" fill="#c7d3e6" font-family="Arial,sans-serif" font-size="22">IT Solutions &amp; Software Development</text>
+  <path d="M76 418h472" stroke="#67a3ff" stroke-opacity=".5"/>
+  <text x="76" y="466" fill="#a9b9d2" font-family="Arial,sans-serif" font-size="20">Your trusted technology partner for modern,</text>
+  <text x="76" y="498" fill="#a9b9d2" font-family="Arial,sans-serif" font-size="20">scalable and intelligent solutions.</text>
+  <g transform="translate(792 149)" fill="none" stroke="#67a3ff">
+    <rect width="250" height="250" rx="32" stroke-opacity=".24" stroke-width="2"/>
+    <rect x="24" y="24" width="202" height="202" rx="25" stroke-opacity=".45" stroke-width="2"/>
+    <path d="M77 169 114 81h23l37 88h-25l-24-57-24 57H77Z" fill="#67a3ff" stroke="none"/>
+    <path d="M101 142h50" stroke="#f3f7ff" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="180" cy="75" r="7" fill="#f3f7ff" stroke="none"/>
+  </g>
+  <text x="792" y="450" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">PRIVATE LIMITED</text>
+  <path d="M72 557h1056" stroke="#67a3ff" stroke-opacity=".4"/>
+  <text x="72" y="594" fill="#8598b8" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">DIGITAL VISITING CARD</text>
+</svg>
